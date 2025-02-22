@@ -1,3 +1,5 @@
+- [Home](Home)
+
 # Notion Module
  
 - [Add-NotionBlockToPage](Add-NotionBlockToPage)
@@ -15,7 +17,6 @@
 - [Get-NotionPageChildren](Get-NotionPageChildren)
 - [Get-NotionPageProperty](Get-NotionPageProperty)
 - [Get-NotionUser](Get-NotionUser)
-- [Home](Home)
 - [Invoke-NotionApiCall](Invoke-NotionApiCall)
 - [Move-NotionDatabaseToArchive](Move-NotionDatabaseToArchive)
 - [Move-NotionPageToArchive](Move-NotionPageToArchive)
