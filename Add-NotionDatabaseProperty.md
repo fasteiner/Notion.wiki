@@ -2,7 +2,7 @@
 Category: Commands
 external help file: Notion-help.xml
 Module Name: Notion
-online version:
+online version: https://developers.notion.com/reference/update-property-schema-object
 schema: 2.0.0
 Type: Command
 ---
@@ -28,35 +28,29 @@ The function supports pipeline input for adding multiple properties in a single 
 
 ### EXAMPLE 1
 ```
-```powershell
 Add-NotionDatabaseProperty -DatabaseId "12345abcde" -property @{ type = "title"; title = @{ text = @{ content = "New Title" } } } -PropertyName "Title"
-```
 ```
 
 Adds a new title property named "Title" to the database with the ID \`12345abcde\`.
 
 ### EXAMPLE 2
 ```
-```powershell
 @(
     @{ property = @{ type = "number"; number = @{ format = "number" } }; PropertyName = "Score" },
     @{ property = @{ type = "select"; select = @{ options = @(@{ name = "Option 1" }, @{ name = "Option 2" }) } }; PropertyName = "Category" }
 ) | Add-NotionDatabaseProperty -DatabaseId "12345abcde"
-```
 ```
 
 Adds multiple properties (\`Score\` and \`Category\`) to the database with the ID \`12345abcde\` using pipeline input.
 
 ### EXAMPLE 3
 ```
-```powershell
 $input = @{
     DatabaseId = "12345abcde"
     property = @{ type = "number"; number = @{ format = "number" } }
     PropertyName = "Score"
 }
 Add-NotionDatabaseProperty @input
-```
 ```
 
 Adds a new number property named "Score" to the database with the ID \`12345abcde\`.
@@ -139,5 +133,5 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## RELATED LINKS
 
-[API reference: Update database properties https://developers.notion.com/reference/update-property-schema-object]()
+[https://developers.notion.com/reference/update-property-schema-object](https://developers.notion.com/reference/update-property-schema-object)
 

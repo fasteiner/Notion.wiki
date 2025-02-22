@@ -14,8 +14,15 @@ Adds one or more Notion blocks to a specified Notion page.
 
 ## SYNTAX
 
+### Page
 ```
-Add-NotionBlockToPage [-Page] <notion_page> [-Block] <notion_block[]> [-ProgressAction <ActionPreference>]
+Add-NotionBlockToPage -Page <notion_page> -Block <notion_block[]> [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
+```
+
+### PageID
+```
+Add-NotionBlockToPage -pageID <Object> -Block <notion_block[]> [-ProgressAction <ActionPreference>]
  [<CommonParameters>]
 ```
 
@@ -30,11 +37,9 @@ to update the page with the new blocks.
 
 ### EXAMPLE 1
 ```
-```powershell
 $Page = Get-NotionPage -Id "12345678-90ab-cdef-1234-567890abcdef"
 $Block = New-NotionBlock -Type "paragraph" -Text "Hello, Notion!"
 Add-NotionBlockToPage -Page $Page -Block $Block
-```
 ```
 
 Description: This example retrieves a Notion page by ID and creates a new paragraph 
@@ -42,12 +47,10 @@ block, then adds it to the page.
 
 ### EXAMPLE 2
 ```
-```powershell
 $Page = Get-NotionPage -Id "12345678-90ab-cdef-1234-567890abcdef"
 $Block1 = New-NotionBlock -Type "heading_1" -Text "Main Heading"
 $Block2 = New-NotionBlock -Type "paragraph" -Text "This is a paragraph under the heading."
 Add-NotionBlockToPage -Page $Page -Block @($Block1, $Block2)
-```
 ```
 
 Description: This example retrieves a Notion page and adds a heading block followed 
@@ -69,7 +72,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 2
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -81,15 +84,37 @@ Type: notion_page
 Required: Yes
 Position: Named
 Accept pipeline input: No
+ParameterSetName: Page
 Help Message: The parent page to add the block to.
 
 ```yaml
 Type: notion_page
-Parameter Sets: (All)
+Parameter Sets: Page
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -pageID
+Specifies the page id of the parent page.
+Type: string
+Required: Yes
+Position: Named
+Accept pipeline input: No
+ParameterSetName: PageID
+Help Message: The page id of the parent page.
+
+```yaml
+Type: Object
+Parameter Sets: PageID
+Aliases:
+
+Required: True
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
