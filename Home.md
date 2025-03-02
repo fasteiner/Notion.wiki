@@ -1,6 +1,6 @@
 # Welcome to the Notion wiki
 
-<sup>_Notion v0.2.0-preview0835_</sup>
+<sup>_Notion v0.2.0-preview0850_</sup>
 
 Here you will find all the information you need to use Notion.
 
@@ -126,9 +126,9 @@ The enumerations (enums) are predefined values which are valid for a certain pro
 
 ### Classes
 - `[annotation]`
-- `[heading_1]`
-- `[heading_2]`
-- `[heading_3]`
+- `[notion_heading_1_block]`
+- `[notion_heading_2_block]`
+- `[notion_heading_3_block]`
 - `[notion_block]`
 - `[notion_bookmark_block]`
 - `[notion_bot_user]`
