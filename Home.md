@@ -1,6 +1,6 @@
 # Welcome to the Notion wiki
 
-<sup>_Notion v0.2.0-preview0850_</sup>
+<sup>_Notion v0.2.0-preview0858_</sup>
 
 Here you will find all the information you need to use Notion.
 
