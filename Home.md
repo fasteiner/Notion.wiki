@@ -1,6 +1,6 @@
 # Welcome to the Notion wiki
 
-<sup>_Notion v0.2.0-preview0858_</sup>
+<sup>_Notion v0.2.0-preview0893_</sup>
 
 Here you will find all the information you need to use Notion.
 
@@ -10,9 +10,9 @@ for this repository.
 
 ## Idea behind a class based Notion module
 
-There are several attepts to talkto the Notion API out there, but most of them din't take care of the correct
-syntax of the individual configuration of each block/page/database etc. So I decided to create classes for all
-available Notion objects presented by the API. (there are some objects which ar not available right now -
+There are several attempts to talk to the Notion API out there, but most of them didn't take care of the correct
+syntax of the individual configuration of each block/page/database etc. So we decided to create classes for all
+available Notion objects presented by the API. (there are some objects which are not available right now -
 end of 2024 like e.g. template)
 
 The charm of Notion classes are thies simple use while creating objects.
@@ -38,6 +38,16 @@ There are several type of Notion object for different purposes.
 - Unfurl attribute
 - File
 - Emoji
+
+Find the classes Documentation here: [Classes Documentation](../../docs/Classes/)
+
+### General used verbs for those objects
+
+- Get (retrieves an object)
+- New (creates an object without uploading it)
+- Add (adds a new object to another already existing object e.g. a block to a page)
+- Update (modifies an object)
+- Remove (deletes an object)
 
 Each of the objects have got individual CmdLets to deal with.
 <div style="display: flex;">
