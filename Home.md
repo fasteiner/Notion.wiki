@@ -1,6 +1,6 @@
 # Welcome to the Notion wiki
 
-<sup>_Notion v0.2.0-preview0894_</sup>
+<sup>_Notion v0.2.0-preview0895_</sup>
 
 Here you will find all the information you need to use Notion.
 
@@ -39,7 +39,7 @@ There are several type of Notion object for different purposes.
 - File
 - Emoji
 
-Find the classes Documentation here: [Classes Documentation]((https://github.com/fasteiner/Notion/tree/main/docs/Classes))
+Find the classes Documentation here: [Classes Documentation](https://github.com/fasteiner/Notion/tree/main/docs/Classes)
 
 ### General used verbs for those objects
 
