@@ -1,30 +1,213 @@
 # Notion Module
- 
-- [Add-NotionBlockToPage](Add-NotionBlockToPage)
-- [Add-NotionDatabaseProperty](Add-NotionDatabaseProperty)
-- [Add-NotionHeaderToBlock](Add-NotionHeaderToBlock)
-- [Add-NotionPageToDatabase](Add-NotionPageToDatabase)
+
+ [Home](Home)<br>
+ [Module FAQ](Module FAQ)<br>
+ [SetupOfIntegration](SetupOfIntegration)<br>
+
+<details><summary>Commands
+
+</summary>
+
 - [Connect-Notion](Connect-Notion)
 - [ConvertTo-NotionObject](ConvertTo-NotionObject)
 - [Disconnect-Notion](Disconnect-Notion)
-- [Edit-NotionDatabase](Edit-NotionDatabase)
-- [Get-NotionBlock](Get-NotionBlock)
-- [Get-NotionBlockChildren](Get-NotionBlockChildren)
-- [Get-NotionDatabase](Get-NotionDatabase)
-- [Get-NotionPage](Get-NotionPage)
-- [Get-NotionPageChildren](Get-NotionPageChildren)
-- [Get-NotionPageProperty](Get-NotionPageProperty)
-- [Get-NotionUser](Get-NotionUser)
-- [Home](Home)
 - [Invoke-NotionApiCall](Invoke-NotionApiCall)
-- [Move-NotionDatabaseToArchive](Move-NotionDatabaseToArchive)
-- [Move-NotionPageToArchive](Move-NotionPageToArchive)
-- [New-NotionDatabase](New-NotionDatabase)
-- [New-NotionHeader](New-NotionHeader)
-- [New-NotionPage](New-NotionPage)
-- [Remove-NotionDatabase](Remove-NotionDatabase)
-- [Remove-NotionDatabaseProperty](Remove-NotionDatabaseProperty)
-- [Remove-NotionPage](Remove-NotionPage)
-- [Restore-NotionDatabase](Restore-NotionDatabase)
-- [Restore-NotionPage](Restore-NotionPage)
-- [Update-NotionPageProperty](Update-NotionPageProperty)
+- Block
+  - [Add-NotionBlockToPage](Add-NotionBlockToPage)
+  - [Get-NotionBlock](Get-NotionBlock)
+  - [Get-NotionBlockChildren](Get-NotionBlockChildren)
+  - [Remove-NotionBlock](Remove-NotionBlock)
+  - [Update-NotionBlock](Update-NotionBlock)
+  - Heading
+    - [Add-NotionHeaderToBlock](Add-NotionHeaderToBlock)
+    - [New-NotionHeader](New-NotionHeader)
+  - Table
+    - [New-NotionTable](New-NotionTable)
+    - [New-NotionTableRow](New-NotionTableRow)
+- Database
+  - [Add-NotionPageToDatabase](Add-NotionPageToDatabase)
+  - [Edit-NotionDatabase](Edit-NotionDatabase)
+  - [Get-NotionDatabase](Get-NotionDatabase)
+  - [Move-NotionDatabaseToArchive](Move-NotionDatabaseToArchive)
+  - [New-NotionDatabase](New-NotionDatabase)
+  - [Remove-NotionDatabase](Remove-NotionDatabase)
+  - [Restore-NotionDatabase](Restore-NotionDatabase)
+  - DatabaseProperties
+    - [Add-NotionDatabaseProperty](Add-NotionDatabaseProperty)
+    - [New-NotionDatabaseProperty](New-NotionDatabaseProperty)
+    - [Remove-NotionDatabaseProperty](Remove-NotionDatabaseProperty)
+- Page
+  - [Get-NotionPage](Get-NotionPage)
+  - [Get-NotionPageChildren](Get-NotionPageChildren)
+  - [Move-NotionPageToArchive](Move-NotionPageToArchive)
+  - [New-NotionPage](New-NotionPage)
+  - [Remove-NotionPage](Remove-NotionPage)
+  - [Restore-NotionPage](Restore-NotionPage)
+  - PageProperties
+    - [Get-NotionPageProperty](Get-NotionPageProperty)
+    - [Update-NotionPageProperty](Update-NotionPageProperty)
+- User
+  - [Get-NotionUser](Get-NotionUser)</details>
+
+<details><summary>Classes
+
+</summary>
+
+- Block
+  - [Block](04_Block)
+  - [Bookmark](05_Bookmark)
+  - [Breadcrumb](06_Breadcrumb)
+  - [Bulleted_List_Item](07_Bulleted_List_Item)
+  - [Callout](08_Callout)
+  - [Child_Database](09_Child_Database)
+  - [Child_Page](10_Child_Page)
+  - [Code](11_Code)
+  - [Column](12_Column)
+  - [Column_List](13_Column_List)
+  - [Divider](14_Divider)
+  - [Embed](15_Embed)
+  - [Equation](16_Equation)
+  - [Heading](17.1_Heading)
+  - [Image](21_Image)
+  - [Link_Preview](21_Link_Preview)
+  - [Numbered_List_Item](22_Numbered_List_Item)
+  - [Paragraph](23_Paragraph)
+  - [File_block](23.1_File_block)
+  - [PDF](24_PDF)
+  - [Quote](25_Quote)
+  - [Synced_Block](26_Synced_Block)
+  - [Table](27.99_Table)
+  - [Table_Of_Contents](30_Table_Of_Contents)
+  - [To_do](31_To_do)
+  - [Toggle](32_Toggle)
+  - [Video](33_Video)
+  - RichText
+    - [Rich_Text](01_Rich_Text)
+    - [Rich_Text_Annotation](02_Rich_Text_Annotation)
+    - Type
+      - [Rich_text_text](01_Rich_text_text)
+      - [Rich_text_mention](02_Rich_text_mention)
+      - [Rich_text_equation](03_Rich_text_equation)
+      - MentionObject
+        - [rich_text_mention_database](01_rich_text_mention_database)
+        - [rich_text_mention_date](02_rich_text_mention_date)
+        - [rich_text_mention_link_preview](03_rich_text_mention_link_preview)
+        - [rich_text_mention_page](04_rich_text_mention_page)
+        - [rich_text_mention_template_mention](05_rich_text_mention_template_mention)
+        - [rich_text_mention_user](06_rich_text_mention_user)
+- Comment
+  - [comment](01_comment)
+- Database
+  - [Database](01_Database)
+  - DatabaseProperties
+    - [dp_DatabasePropertiesBase](00_dp_DatabasePropertiesBase)
+    - [dp](01_dp)
+    - [dp_checkbox](02_dp_checkbox)
+    - [dp_created_by](03_dp_created_by)
+    - [dp_created_time](04_dp_created_time)
+    - [dp_date](05_dp_date)
+    - [dp_email](07_dp_email)
+    - [dp_files](08_dp_files)
+    - [dp_formula](09_dp_formula)
+    - [dp_last_edited_by](10_dp_last_edited_by)
+    - [dp_last_edited_time](11_dp_last_edited_time)
+    - [dp_multi_select](12_dp_multi_select)
+    - [dp_number](13_dp_number)
+    - [dp_people](14_dp_people)
+    - [dp_phone_number](15_dp_phone_number)
+    - [dp_relation](16_dp_relation)
+    - [dp_rich_text](17_dp_rich_text)
+    - [dp_rollup](18_dp_rollup)
+    - [dp_select](19_dp_select)
+    - [dp_status](20_dp_status)
+    - [dp_title](21_dp_title)
+    - [dp_url](22_dp_url)
+    - [dp_unique_id](23_dp_unique_id)
+- Emoji
+  - [emoji](01_emoji)
+  - [custom_emoji](02_custom_emoji)
+- File
+  - [file](01_file)
+  - [notion_hosted_file](02_notion_hosted_file)
+  - [external_file](03_external_file)
+- General
+  - [icon](00_icon)
+  - [formula](09_formula)
+  - [multi_select_item](12_multi_select_item)
+  - [rollup](17_rollup)
+  - [select](19_select)
+  - [status](20_status)
+- Page
+  - [page](01_page)
+  - [page_reference](04_page_reference)
+  - PageProperties
+    - [pp_base](00_pp_base)
+    - [pp](01_pp)
+    - [pp_checkbox](02_pp_checkbox)
+    - [pp_created_by](03_pp_created_by)
+    - [pp_created_time](04_pp_created_time)
+    - [pp_date](05_pp_date)
+    - [pp_email](07_pp_email)
+    - [pp_files](08_pp_files)
+    - [pp_formula](09_pp_formula)
+    - [pp_last_edited_by](10_pp_last_edited_by)
+    - [pp_last_edited_time](11_pp_last_edited_time)
+    - [pp_multi_select](12_pp_multi_select)
+    - [pp_number](13_pp_number)
+    - [pp_people](14_pp_people)
+    - [pp_phone_number](15_pp_phone_number)
+    - [pp_relation](16_pp_relation)
+    - [pp_rollup](17_pp_rollup)
+    - [pp_rich_text](18_pp_rich_text)
+    - [pp_select](19_pp_select)
+    - [pp_status](20_pp_status)
+    - [pp_title](21_pp_title)
+    - [pp_url](22_pp_url)
+    - [pp_unique_id](23_pp_unique_id)
+    - [pp_verification](24_pp_verification)
+- Parent
+  - [parent](00_parent)
+  - [database_parent](01_database_parent)
+  - [page_parent](02_page_parent)
+  - [workspace_parent](03_workspace_parent)
+  - [block_parent](04_block_parent)
+- Unfurl attribute
+  - [unfurl_attribute](01_unfurl_attribute)
+- User
+  - [user](01_user)
+  - [people](02_people)
+  - [bot](03_bot)</details>
+
+<details><summary>Enums
+
+</summary>
+
+- [notion_color](01_notion_color)
+- [icontype](05_icontype)
+- Block
+  - [blocktype](01_blocktype)
+  - RichText
+    - [rich_text_type](01_rich_text_type)
+    - [rich_text_mention_type](02_rich_text_mention_type)
+    - Type
+      - MentionType
+        - [template_Mention_Date](01_template_Mention_Date)
+- DatabaseProperties
+  - [db_DatabasePropertyType](01_db_DatabasePropertyType)
+  - [db_DatabasePropertyFormatType](02_db_DatabasePropertyFormatType)
+  - [db_DatabasePropertyRelationType](03_db_DatabasePropertyRelationType)
+- File
+  - [Notion_Filetype](01_Notion_Filetype)
+- PageProperties
+  - [Page_Property_Type](00_Page_Property_Type)
+  - [Page_Property_Verification_State](06_Page_Property_Verification_State)
+- Parent
+  - [parent_type](00_parent_type)
+- Properties
+  - [Property_Color](01_Property_Color)
+  - [Property_Formula_Type](03_Property_Formula_Type)
+  - [Property_Rollup_Type](04_Property_Rollup_Type)
+  - [Property_Rollup_Function_Type](05_Property_Rollup_Function_Type)
+- User
+  - [bot_owner_type](01_bot_owner_type)</details>
+
