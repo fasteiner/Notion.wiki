@@ -1,7 +1,7 @@
 # Notion Module
 
  [Home](Home)<br>
- [Module FAQ](Module FAQ)<br>
+ [Module-FAQ](Module-FAQ)<br>
  [SetupOfIntegration](SetupOfIntegration)<br>
 
 <details><summary>Commands
