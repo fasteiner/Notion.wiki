@@ -47,7 +47,7 @@ The color of the header.
 Type: notion_color
 Parameter Sets: Params
 Aliases:
-Accepted values: blue, blue_background, brown, brown_background, default, gray, gray_background, green, green_background, orange, orange_background, pink, pink_background, purple, purple_background, red, red_background, yellow, yellow_background
+Accepted values: blue, blue_background, brown, brown_background, default, default_background, gray, gray_background, green, green_background, orange, orange_background, pink, pink_background, purple, purple_background, red, red_background, yellow, yellow_background
 
 Required: True
 Position: Named

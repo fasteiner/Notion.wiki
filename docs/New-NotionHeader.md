@@ -39,7 +39,7 @@ This parameter is optional and defaults to "default".
 Type: notion_color
 Parameter Sets: (All)
 Aliases:
-Accepted values: blue, blue_background, brown, brown_background, default, gray, gray_background, green, green_background, orange, orange_background, pink, pink_background, purple, purple_background, red, red_background, yellow, yellow_background
+Accepted values: blue, blue_background, brown, brown_background, default, default_background, gray, gray_background, green, green_background, orange, orange_background, pink, pink_background, purple, purple_background, red, red_background, yellow, yellow_background
 
 Required: False
 Position: 2
