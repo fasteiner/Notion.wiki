@@ -57,19 +57,100 @@
 ### [Move-NotionPageToArchive](Move-NotionPageToArchive.md)
 {{ Fill in the Description }}
 
+### [New-NotionBlock](New-NotionBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionBookmarkBlock](New-NotionBookmarkBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionBreadcrumbBlock](New-NotionBreadcrumbBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionBulletedListItemBlock](New-NotionBulletedListItemBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionCalloutBlock](New-NotionCalloutBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionChildDatabaseBlock](New-NotionChildDatabaseBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionChildPageBlock](New-NotionChildPageBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionCodeBlock](New-NotionCodeBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionColumnBlock](New-NotionColumnBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionColumnListBlock](New-NotionColumnListBlock.md)
+{{ Fill in the Description }}
+
 ### [New-NotionDatabase](New-NotionDatabase.md)
+{{ Fill in the Description }}
+
+### [New-NotionDividerBlock](New-NotionDividerBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionEmbedBlock](New-NotionEmbedBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionEquationBlock](New-NotionEquationBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionFileBlock](New-NotionFileBlock.md)
 {{ Fill in the Description }}
 
 ### [New-NotionHeader](New-NotionHeader.md)
 {{ Fill in the Description }}
 
+### [New-NotionImageBlock](New-NotionImageBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionLinkPreviewBlock](New-NotionLinkPreviewBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionNumberedListItemBlock](New-NotionNumberedListItemBlock.md)
+{{ Fill in the Description }}
+
 ### [New-NotionPage](New-NotionPage.md)
+{{ Fill in the Description }}
+
+### [New-NotionParagraphBlock](New-NotionParagraphBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionPdfBlock](New-NotionPdfBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionQuoteBlock](New-NotionQuoteBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionSyncedBlock](New-NotionSyncedBlock.md)
 {{ Fill in the Description }}
 
 ### [New-NotionTable](New-NotionTable.md)
 {{ Fill in the Description }}
 
+### [New-NotionTableBlock](New-NotionTableBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionTableOfContentsBlock](New-NotionTableOfContentsBlock.md)
+{{ Fill in the Description }}
+
 ### [New-NotionTableRow](New-NotionTableRow.md)
+{{ Fill in the Description }}
+
+### [New-NotionTableRowBlock](New-NotionTableRowBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionToDoBlock](New-NotionToDoBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionToggleBlock](New-NotionToggleBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionVideoBlock](New-NotionVideoBlock.md)
 {{ Fill in the Description }}
 
 ### [Remove-NotionBlock](Remove-NotionBlock.md)
