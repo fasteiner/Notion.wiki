@@ -1,38 +1,65 @@
 # New-NotionQuoteBlock
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Creates a new Notion quote block object.
 
 ## SYNTAX
 
+### None (Default)
 ```
-New-NotionQuoteBlock [-parameter1] <Object> [<CommonParameters>]
+New-NotionQuoteBlock [<CommonParameters>]
+```
+
+### WithText
+```
+New-NotionQuoteBlock -RichText <Object[]> [-Color <Object>] 
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+This function creates a new instance of the notion_quote_block class.
+You can create an empty quote block or provide rich text and a color for the quote.
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:> {{ Add example code here }}
+### EXAMPLE 1
+```
+New-NotionQuoteBlock -RichText "This is a quote." -Color "gray"
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+New-NotionQuoteBlock
+```
 
 ## PARAMETERS
 
-### -parameter1
-{{ Fill parameter1 Description }}
+### -Color
+The color for the quote block.
+Default is "default".
 
 ```yaml
 Type: Object
-Parameter Sets: (All)
+Parameter Sets: WithText
+Aliases:
+
+Required: False
+Position: Named
+Default value: Default
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -RichText
+The rich text content for the quote block.
+
+```yaml
+Type: Object[]
+Parameter Sets: WithText
 Aliases:
 
 Required: True
-Position: 0
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -43,10 +70,9 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
 ## OUTPUTS
 
-### System.Void
+### notion_quote_block
 ## NOTES
 
 ## RELATED LINKS

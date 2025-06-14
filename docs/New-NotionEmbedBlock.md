@@ -1,38 +1,68 @@
 # New-NotionEmbedBlock
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Creates a new Notion embed block object.
 
 ## SYNTAX
 
+### None (Default)
 ```
-New-NotionEmbedBlock [-parameter1] <Object> [<CommonParameters>]
+New-NotionEmbedBlock [<CommonParameters>]
+```
+
+### BothParams
+```
+New-NotionEmbedBlock -Url <String> -Caption <Object> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+This function creates a new instance of the notion_embed_block class.
+You can create an empty embed block, provide a URL, or provide both a URL and a caption.
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:> {{ Add example code here }}
+### EXAMPLE 1
+```
+New-NotionEmbedBlock -Url "https://example.com"
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+New-NotionEmbedBlock -Url "https://example.com" -Caption "Example caption"
+```
+
+### EXAMPLE 3
+```
+New-NotionEmbedBlock
+```
 
 ## PARAMETERS
 
-### -parameter1
-{{ Fill parameter1 Description }}
+### -Caption
+The caption (rich_text\[\] or object) to be displayed for the embed block.
 
 ```yaml
 Type: Object
-Parameter Sets: (All)
+Parameter Sets: BothParams
 Aliases:
 
 Required: True
-Position: 0
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Url
+The URL to be embedded in the block.
+
+```yaml
+Type: String
+Parameter Sets: BothParams
+Aliases:
+
+Required: True
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -43,10 +73,9 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
 ## OUTPUTS
 
-### System.Void
+### notion_embed_block
 ## NOTES
 
 ## RELATED LINKS

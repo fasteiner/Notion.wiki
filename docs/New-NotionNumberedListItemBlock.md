@@ -1,39 +1,48 @@
 # New-NotionNumberedListItemBlock
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Creates a new Notion numbered list item block object.
 
 ## SYNTAX
 
+### None (Default)
 ```
-New-NotionNumberedListItemBlock [-parameter1] <Object> 
- [<CommonParameters>]
+New-NotionNumberedListItemBlock [<CommonParameters>]
+```
+
+### WithText
+```
+New-NotionNumberedListItemBlock -RichText <Object> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+This function creates a new instance of the notion_numbered_list_item_block class.
+You can create an empty numbered list item block or provide rich text content for the item.
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:> {{ Add example code here }}
+### EXAMPLE 1
+```
+New-NotionNumberedListItemBlock -RichText "Item 1"
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+New-NotionNumberedListItemBlock
+```
 
 ## PARAMETERS
 
-### -parameter1
-{{ Fill parameter1 Description }}
+### -RichText
+The rich text content for the numbered list item.
 
 ```yaml
 Type: Object
-Parameter Sets: (All)
+Parameter Sets: WithText
 Aliases:
 
 Required: True
-Position: 0
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -44,10 +53,9 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
 ## OUTPUTS
 
-### System.Void
+### notion_numbered_list_item_block
 ## NOTES
 
 ## RELATED LINKS

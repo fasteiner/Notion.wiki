@@ -1,39 +1,50 @@
 # New-NotionTableOfContentsBlock
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Creates a new Notion table of contents block object.
 
 ## SYNTAX
 
+### None (Default)
 ```
-New-NotionTableOfContentsBlock [-parameter1] <Object> [<CommonParameters>]
+New-NotionTableOfContentsBlock [<CommonParameters>]
+```
+
+### WithColor
+```
+New-NotionTableOfContentsBlock [-Color <Object>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+This function creates a new instance of the notion_table_of_contents_block class.
+You can create a table of contents block with a specific color or use the default color.
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:> {{ Add example code here }}
+### EXAMPLE 1
+```
+New-NotionTableOfContentsBlock
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+New-NotionTableOfContentsBlock -Color "gray"
+```
 
 ## PARAMETERS
 
-### -parameter1
-{{ Fill parameter1 Description }}
+### -Color
+The color for the table of contents block.
+Default is "default".
 
 ```yaml
 Type: Object
-Parameter Sets: (All)
+Parameter Sets: WithColor
 Aliases:
 
-Required: True
-Position: 0
-Default value: None
+Required: False
+Position: Named
+Default value: Default
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -43,10 +54,9 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
 ## OUTPUTS
 
-### System.Void
+### notion_table_of_contents_block
 ## NOTES
 
 ## RELATED LINKS
