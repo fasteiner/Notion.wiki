@@ -129,7 +129,19 @@
 ### [New-NotionSyncedBlock](New-NotionSyncedBlock.md)
 {{ Fill in the Description }}
 
+### [New-NotionTable](New-NotionTable.md)
+{{ Fill in the Description }}
+
+### [New-NotionTableBlock](New-NotionTableBlock.md)
+{{ Fill in the Description }}
+
 ### [New-NotionTableOfContentsBlock](New-NotionTableOfContentsBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionTableRow](New-NotionTableRow.md)
+{{ Fill in the Description }}
+
+### [New-NotionTableRowBlock](New-NotionTableRowBlock.md)
 {{ Fill in the Description }}
 
 ### [New-NotionToDoBlock](New-NotionToDoBlock.md)

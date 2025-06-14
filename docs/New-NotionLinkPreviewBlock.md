@@ -1,48 +1,38 @@
 # New-NotionLinkPreviewBlock
 
 ## SYNOPSIS
-Creates a new Notion link preview block object.
+{{ Fill in the Synopsis }}
 
 ## SYNTAX
 
-### None (Default)
 ```
-New-NotionLinkPreviewBlock [<CommonParameters>]
-```
-
-### WithUrl
-```
-New-NotionLinkPreviewBlock -Url <String> [<CommonParameters>]
+New-NotionLinkPreviewBlock [-parameter1] <Object> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-This function creates a new instance of the notion_link_preview_block class.
-You can create an empty link preview block or provide a URL for the preview.
+{{ Fill in the Description }}
 
 ## EXAMPLES
 
-### EXAMPLE 1
-```
-New-NotionLinkPreviewBlock -Url "https://example.com"
+### Example 1
+```powershell
+PS C:> {{ Add example code here }}
 ```
 
-### EXAMPLE 2
-```
-New-NotionLinkPreviewBlock
-```
+{{ Add example description here }}
 
 ## PARAMETERS
 
-### -Url
-The URL to be used in the link preview block.
+### -parameter1
+{{ Fill parameter1 Description }}
 
 ```yaml
-Type: String
-Parameter Sets: WithUrl
+Type: Object
+Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
+Position: 0
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -53,9 +43,10 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
+### None
 ## OUTPUTS
 
-### notion_link_preview_block
+### System.Void
 ## NOTES
 
 ## RELATED LINKS

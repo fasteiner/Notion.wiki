@@ -1,131 +1,38 @@
 # New-NotionFileBlock
 
 ## SYNOPSIS
-Creates a new Notion file block object.
+{{ Fill in the Synopsis }}
 
 ## SYNTAX
 
-### None (Default)
 ```
-New-NotionFileBlock [<CommonParameters>]
-```
-
-### External
-```
-New-NotionFileBlock -Name <String> -Caption <Object> -Url <String> 
- [<CommonParameters>]
-```
-
-### Hosted
-```
-New-NotionFileBlock -Name <String> -Caption <Object> -Url <String> [-ExpiryTime <Object>]
- [<CommonParameters>]
-```
-
-### File
-```
-New-NotionFileBlock -File <Object> [<CommonParameters>]
+New-NotionFileBlock [-parameter1] <Object> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-This function creates a new instance of the notion_file_block class.
-You can create an empty file block, provide a hosted file (with name, caption, url, and expiry time),
-provide an external file (with name, caption, and url), or directly assign a file object.
+{{ Fill in the Description }}
 
 ## EXAMPLES
 
-### EXAMPLE 1
-```
-New-NotionFileBlock -Name "example.pdf" -Caption "Example" -Url "https://example.com/file.pdf" -ExpiryTime "2025-12-31T23:59:59Z"
-```
-
-### EXAMPLE 2
-```
-New-NotionFileBlock -Name "example.pdf" -Caption "Example" -Url "https://example.com/file.pdf"
+### Example 1
+```powershell
+PS C:> {{ Add example code here }}
 ```
 
-### EXAMPLE 3
-```
-New-NotionFileBlock -File $notionFileObject
-```
-
-### EXAMPLE 4
-```
-New-NotionFileBlock
-```
+{{ Add example description here }}
 
 ## PARAMETERS
 
-### -Caption
-The caption (rich_text\[\] or object) to be displayed for the file.
+### -parameter1
+{{ Fill parameter1 Description }}
 
 ```yaml
 Type: Object
-Parameter Sets: External, Hosted
+Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ExpiryTime
-The expiry time for hosted files.
-
-```yaml
-Type: Object
-Parameter Sets: Hosted
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -File
-A notion_hosted_file or notion_external_file object to assign directly.
-
-```yaml
-Type: Object
-Parameter Sets: File
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Name
-The name of the file.
-
-```yaml
-Type: String
-Parameter Sets: External, Hosted
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Url
-The URL of the file.
-
-```yaml
-Type: String
-Parameter Sets: External, Hosted
-Aliases:
-
-Required: True
-Position: Named
+Position: 0
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -136,9 +43,10 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
+### None
 ## OUTPUTS
 
-### notion_file_block
+### System.Void
 ## NOTES
 
 ## RELATED LINKS

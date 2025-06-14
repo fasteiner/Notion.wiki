@@ -1,74 +1,38 @@
 # New-NotionParagraphBlock
 
 ## SYNOPSIS
-Creates a new Notion paragraph block object.
+{{ Fill in the Synopsis }}
 
 ## SYNTAX
 
-### None (Default)
 ```
-New-NotionParagraphBlock [<CommonParameters>]
-```
-
-### WithTextAndColor
-```
-New-NotionParagraphBlock -RichText <Object[]> [-Color <Object>] 
- [<CommonParameters>]
-```
-
-### WithText
-```
-New-NotionParagraphBlock -RichText <Object[]> [<CommonParameters>]
+New-NotionParagraphBlock [-parameter1] <Object> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-This function creates a new instance of the notion_paragraph_block class.
-You can create an empty paragraph block, provide rich text content, or provide rich text content and a color.
+{{ Fill in the Description }}
 
 ## EXAMPLES
 
-### EXAMPLE 1
-```
-New-NotionParagraphBlock
-```
-
-### EXAMPLE 2
-```
-New-NotionParagraphBlock -RichText "This is a paragraph."
+### Example 1
+```powershell
+PS C:> {{ Add example code here }}
 ```
 
-### EXAMPLE 3
-```
-New-NotionParagraphBlock -RichText "This is a paragraph." -Color "yellow"
-```
+{{ Add example description here }}
 
 ## PARAMETERS
 
-### -Color
-The color for the paragraph block.
+### -parameter1
+{{ Fill parameter1 Description }}
 
 ```yaml
 Type: Object
-Parameter Sets: WithTextAndColor
-Aliases:
-
-Required: False
-Position: Named
-Default value: Default
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -RichText
-The rich text content for the paragraph block.
-
-```yaml
-Type: Object[]
-Parameter Sets: WithTextAndColor, WithText
+Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
+Position: 0
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -79,9 +43,10 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
+### None
 ## OUTPUTS
 
-### notion_paragraph_block
+### System.Void
 ## NOTES
 
 ## RELATED LINKS

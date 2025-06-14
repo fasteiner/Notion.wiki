@@ -1,70 +1,39 @@
 # New-NotionBulletedListItemBlock
 
 ## SYNOPSIS
-Creates a new Notion bulleted list item block object.
+{{ Fill in the Synopsis }}
 
 ## SYNTAX
 
-### None (Default)
 ```
-New-NotionBulletedListItemBlock [<CommonParameters>]
-```
-
-### WithText
-```
-New-NotionBulletedListItemBlock -RichText <Object> [-Color <Object>] 
+New-NotionBulletedListItemBlock [-parameter1] <Object> 
  [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-This function creates a new instance of the notion_bulleted_list_item_block class.
-You can create an empty bulleted list item block, or provide rich text and an optional color.
+{{ Fill in the Description }}
 
 ## EXAMPLES
 
-### EXAMPLE 1
-```
-New-NotionBulletedListItemBlock -RichText "Item 1" -Color "red"
-```
-
-### EXAMPLE 2
-```
-New-NotionBulletedListItemBlock -RichText "Item 2"
+### Example 1
+```powershell
+PS C:> {{ Add example code here }}
 ```
 
-### EXAMPLE 3
-```
-New-NotionBulletedListItemBlock
-```
+{{ Add example description here }}
 
 ## PARAMETERS
 
-### -Color
-The color for the bulleted list item.
-Default is "default".
+### -parameter1
+{{ Fill parameter1 Description }}
 
 ```yaml
 Type: Object
-Parameter Sets: WithText
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -RichText
-The rich text content for the bulleted list item.
-
-```yaml
-Type: Object
-Parameter Sets: WithText
+Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
+Position: 0
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -75,9 +44,10 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
+### None
 ## OUTPUTS
 
-### notion_bulleted_list_item_block
+### System.Void
 ## NOTES
 
 ## RELATED LINKS

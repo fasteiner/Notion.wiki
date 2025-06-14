@@ -1,74 +1,38 @@
 # New-NotionToDoBlock
 
 ## SYNOPSIS
-Creates a new Notion to-do block object.
+{{ Fill in the Synopsis }}
 
 ## SYNTAX
 
-### None (Default)
 ```
-New-NotionToDoBlock [<CommonParameters>]
-```
-
-### WithTextAndChecked
-```
-New-NotionToDoBlock -RichText <Object> -Checked <Boolean> 
- [<CommonParameters>]
-```
-
-### WithText
-```
-New-NotionToDoBlock -RichText <Object> [<CommonParameters>]
+New-NotionToDoBlock [-parameter1] <Object> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-This function creates a new instance of the notion_to_do_block class.
-You can create an empty to-do block, provide rich text content, or provide rich text content and a checked state.
+{{ Fill in the Description }}
 
 ## EXAMPLES
 
-### EXAMPLE 1
-```
-New-NotionToDoBlock
-```
-
-### EXAMPLE 2
-```
-New-NotionToDoBlock -RichText "Buy milk"
+### Example 1
+```powershell
+PS C:> {{ Add example code here }}
 ```
 
-### EXAMPLE 3
-```
-New-NotionToDoBlock -RichText "Buy milk" -Checked $true
-```
+{{ Add example description here }}
 
 ## PARAMETERS
 
-### -Checked
-Indicates whether the to-do item is checked.
-
-```yaml
-Type: Boolean
-Parameter Sets: WithTextAndChecked
-Aliases:
-
-Required: True
-Position: Named
-Default value: False
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -RichText
-The rich text content for the to-do item.
+### -parameter1
+{{ Fill parameter1 Description }}
 
 ```yaml
 Type: Object
-Parameter Sets: WithTextAndChecked, WithText
+Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
+Position: 0
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -79,9 +43,10 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
+### None
 ## OUTPUTS
 
-### notion_to_do_block
+### System.Void
 ## NOTES
 
 ## RELATED LINKS
