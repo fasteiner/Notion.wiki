@@ -1,52 +1,35 @@
 # New-NotionDividerBlock
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Creates a new Notion divider block object.
 
 ## SYNTAX
 
 ```
-New-NotionDividerBlock [-parameter1] <Object> [<CommonParameters>]
+New-NotionDividerBlock [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+This function creates a new instance of the notion_divider_block class.
+The divider block does not require any parameters.
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:> {{ Add example code here }}
+### EXAMPLE 1
 ```
-
-{{ Add example description here }}
+New-NotionDividerBlock
+```
 
 ## PARAMETERS
-
-### -parameter1
-{{ Fill parameter1 Description }}
-
-```yaml
-Type: Object
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: 0
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### CommonParameters
 This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
-### None
 ## OUTPUTS
 
-### System.Void
+### notion_divider_block
 ## NOTES
 
 ## RELATED LINKS

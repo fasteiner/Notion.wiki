@@ -23,61 +23,58 @@
     - [New-NotionBookmarkBlock](New-NotionBookmarkBlock)
   - Breadcrumb
     - [New-NotionBreadcrumbBlock](New-NotionBreadcrumbBlock)
-  - Cmds
-    - BulletedListItem
-      - [New-NotionBulletedListItemBlock](New-NotionBulletedListItemBlock)
-    - Callout
-      - [New-NotionCalloutBlock](New-NotionCalloutBlock)
-    - ChildDatabase
-      - [New-NotionChildDatabaseBlock](New-NotionChildDatabaseBlock)
+  - BulletedListItem
+    - [New-NotionBulletedListItemBlock](New-NotionBulletedListItemBlock)
+  - Callout
+    - [New-NotionCalloutBlock](New-NotionCalloutBlock)
+  - ChildDatabase
+    - [New-NotionChildDatabaseBlock](New-NotionChildDatabaseBlock)
     - ChildPage
       - [New-NotionChildPageBlock](New-NotionChildPageBlock)
-    - Code
-      - [New-NotionCodeBlock](New-NotionCodeBlock)
-    - Column
-      - [New-NotionColumnBlock](New-NotionColumnBlock)
-    - ColumnList
-      - [New-NotionColumnListBlock](New-NotionColumnListBlock)
-    - Divider
-      - [New-NotionDividerBlock](New-NotionDividerBlock)
-    - Embed
-      - [New-NotionEmbedBlock](New-NotionEmbedBlock)
-    - Equation
-      - [New-NotionEquationBlock](New-NotionEquationBlock)
-    - File
-      - [New-NotionFileBlock](New-NotionFileBlock)
+  - Cmds
     - Image
       - [New-NotionImageBlock](New-NotionImageBlock)
-    - LinkPreview
-      - [New-NotionLinkPreviewBlock](New-NotionLinkPreviewBlock)
-    - NumberedListItem
-      - [New-NotionNumberedListItemBlock](New-NotionNumberedListItemBlock)
-    - Paragraph
-      - [New-NotionParagraphBlock](New-NotionParagraphBlock)
     - Pdf
       - [New-NotionPdfBlock](New-NotionPdfBlock)
-    - Quote
-      - [New-NotionQuoteBlock](New-NotionQuoteBlock)
-    - Synced
-      - [New-NotionSyncedBlock](New-NotionSyncedBlock)
-    - Table
-      - [New-NotionTableBlock](New-NotionTableBlock)
-    - TableOfContents
-      - [New-NotionTableOfContentsBlock](New-NotionTableOfContentsBlock)
-    - TableRow
-      - [New-NotionTableRowBlock](New-NotionTableRowBlock)
-    - ToDo
-      - [New-NotionToDoBlock](New-NotionToDoBlock)
-    - Toggle
-      - [New-NotionToggleBlock](New-NotionToggleBlock)
     - Video
       - [New-NotionVideoBlock](New-NotionVideoBlock)
+  - Code
+    - [New-NotionCodeBlock](New-NotionCodeBlock)
+  - Column
+    - [New-NotionColumnBlock](New-NotionColumnBlock)
+  - ColumnList
+    - [New-NotionColumnListBlock](New-NotionColumnListBlock)
+  - Divider
+    - [New-NotionDividerBlock](New-NotionDividerBlock)
+  - Embed
+    - [New-NotionEmbedBlock](New-NotionEmbedBlock)
+  - Equation
+    - [New-NotionEquationBlock](New-NotionEquationBlock)
+  - File
+    - [New-NotionFileBlock](New-NotionFileBlock)
   - Heading
     - [Add-NotionHeaderToBlock](Add-NotionHeaderToBlock)
     - [New-NotionHeader](New-NotionHeader)
+  - LinkPreview
+    - [New-NotionLinkPreviewBlock](New-NotionLinkPreviewBlock)
+  - NumberedListItem
+    - [New-NotionNumberedListItemBlock](New-NotionNumberedListItemBlock)
+  - Paragraph
+    - [New-NotionParagraphBlock](New-NotionParagraphBlock)
+  - Quote
+    - [New-NotionQuoteBlock](New-NotionQuoteBlock)
+  - Synced
+    - [New-NotionSyncedBlock](New-NotionSyncedBlock)
   - Table
-    - [New-NotionTable](New-NotionTable)
-    - [New-NotionTableRow](New-NotionTableRow)
+    - [New-NotionTableBlock](New-NotionTableBlock)
+  - TableOfContents
+    - [New-NotionTableOfContentsBlock](New-NotionTableOfContentsBlock)
+  - TableRow
+    - [New-NotionTableRowBlock](New-NotionTableRowBlock)
+  - ToDo
+    - [New-NotionToDoBlock](New-NotionToDoBlock)
+  - Toggle
+    - [New-NotionToggleBlock](New-NotionToggleBlock)
 - Database
   - [Add-NotionPageToDatabase](Add-NotionPageToDatabase)
   - [Edit-NotionDatabase](Edit-NotionDatabase)

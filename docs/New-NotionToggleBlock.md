@@ -1,38 +1,70 @@
 # New-NotionToggleBlock
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Creates a new Notion toggle block object.
 
 ## SYNTAX
 
+### None (Default)
 ```
-New-NotionToggleBlock [-parameter1] <Object> [<CommonParameters>]
+New-NotionToggleBlock [<CommonParameters>]
+```
+
+### WithText
+```
+New-NotionToggleBlock -RichText <Object[]> [-Color <Object>] 
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+This function creates a new instance of the notion_toggle_block class.
+You can create an empty toggle block, or provide rich text and an optional color.
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:> {{ Add example code here }}
+### EXAMPLE 1
+```
+New-NotionToggleBlock
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+New-NotionToggleBlock -RichText "Details"
+```
+
+### EXAMPLE 3
+```
+New-NotionToggleBlock -RichText "Details" -Color "gray"
+```
 
 ## PARAMETERS
 
-### -parameter1
-{{ Fill parameter1 Description }}
+### -Color
+The color for the toggle block.
+Default is "default".
 
 ```yaml
 Type: Object
-Parameter Sets: (All)
+Parameter Sets: WithText
+Aliases:
+
+Required: False
+Position: Named
+Default value: Default
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -RichText
+The rich text content for the toggle block.
+
+```yaml
+Type: Object[]
+Parameter Sets: WithText
 Aliases:
 
 Required: True
-Position: 0
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -43,10 +75,9 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
 ## OUTPUTS
 
-### System.Void
+### notion_toggle_block
 ## NOTES
 
 ## RELATED LINKS

@@ -1,38 +1,42 @@
 # New-NotionEquationBlock
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Creates a new Notion equation block object.
 
 ## SYNTAX
 
 ```
-New-NotionEquationBlock [-parameter1] <Object> [<CommonParameters>]
+New-NotionEquationBlock [-Expression <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+This function creates a new instance of the notion_equation_block class.
+You can create an empty equation block or provide an expression for the equation.
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:> {{ Add example code here }}
+### EXAMPLE 1
+```
+New-NotionEquationBlock -Expression "\frac{a}{b}"
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+New-NotionEquationBlock
+```
 
 ## PARAMETERS
 
-### -parameter1
-{{ Fill parameter1 Description }}
+### -Expression
+The LaTeX expression to be displayed in the equation block.
 
 ```yaml
-Type: Object
+Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: True
-Position: 0
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -43,10 +47,9 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
 ## OUTPUTS
 
-### System.Void
+### notion_equation_block
 ## NOTES
 
 ## RELATED LINKS
