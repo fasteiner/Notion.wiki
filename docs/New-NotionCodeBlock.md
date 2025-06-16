@@ -21,15 +21,21 @@ You can create an empty code block, provide code text and language, or provide c
 New-NotionCodeBlock -Text '$a = 1' -Language 'powershell'
 ```
 
+Creates a code block with the specified text and language.
+
 ### EXAMPLE 2
 ```
 New-NotionCodeBlock -Text '$a = 1' -Caption 'Example' -Language 'powershell'
 ```
 
+Creates a code block with the specified text, caption, and language.
+
 ### EXAMPLE 3
 ```
 New-NotionCodeBlock
 ```
+
+Creates an empty code block.
 
 ## PARAMETERS
 
@@ -85,8 +91,9 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## OUTPUTS
 
-### notion_code_block
+### [notion_code_block]
 ## NOTES
+https://developers.notion.com/reference/block#code
 
 ## RELATED LINKS
 

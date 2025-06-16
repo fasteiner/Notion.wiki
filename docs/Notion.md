@@ -102,7 +102,7 @@
 ### [New-NotionFileBlock](New-NotionFileBlock.md)
 {{ Fill in the Description }}
 
-### [New-NotionHeader](New-NotionHeader.md)
+### [New-NotionHeadingBlock](New-NotionHeadingBlock.md)
 {{ Fill in the Description }}
 
 ### [New-NotionImageBlock](New-NotionImageBlock.md)
@@ -124,6 +124,12 @@
 {{ Fill in the Description }}
 
 ### [New-NotionQuoteBlock](New-NotionQuoteBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionRichText](New-NotionRichText.md)
+{{ Fill in the Description }}
+
+### [New-NotionRichTextAnnotation](New-NotionRichTextAnnotation.md)
 {{ Fill in the Description }}
 
 ### [New-NotionSyncedBlock](New-NotionSyncedBlock.md)

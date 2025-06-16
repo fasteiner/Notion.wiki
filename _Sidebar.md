@@ -19,6 +19,9 @@
   - [New-NotionBlock](New-NotionBlock)
   - [Remove-NotionBlock](Remove-NotionBlock)
   - [Update-NotionBlock](Update-NotionBlock)
+  - _RichText
+    - [New-NotionRichText](New-NotionRichText)
+    - [New-NotionRichTextAnnotation](New-NotionRichTextAnnotation)
   - Bookmark
     - [New-NotionBookmarkBlock](New-NotionBookmarkBlock)
   - Breadcrumb
@@ -54,7 +57,7 @@
     - [New-NotionFileBlock](New-NotionFileBlock)
   - Heading
     - [Add-NotionHeaderToBlock](Add-NotionHeaderToBlock)
-    - [New-NotionHeader](New-NotionHeader)
+    - [New-NotionHeadingBlock](New-NotionHeadingBlock)
   - LinkPreview
     - [New-NotionLinkPreviewBlock](New-NotionLinkPreviewBlock)
   - NumberedListItem
