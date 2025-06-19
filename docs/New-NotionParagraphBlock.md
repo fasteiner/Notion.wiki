@@ -5,20 +5,9 @@ Creates a new Notion paragraph block object.
 
 ## SYNTAX
 
-### None (Default)
 ```
-New-NotionParagraphBlock [<CommonParameters>]
-```
-
-### WithTextAndColor
-```
-New-NotionParagraphBlock -RichText <Object[]> [-Color <Object>] 
+New-NotionParagraphBlock [[-RichText] <Object[]>] [[-Color] <Object>] 
  [<CommonParameters>]
-```
-
-### WithText
-```
-New-NotionParagraphBlock -RichText <Object[]> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -32,15 +21,21 @@ You can create an empty paragraph block, provide rich text content, or provide r
 New-NotionParagraphBlock
 ```
 
+Creates a new empty Notion paragraph block.
+
 ### EXAMPLE 2
 ```
 New-NotionParagraphBlock -RichText "This is a paragraph."
 ```
 
+Creates a new Notion paragraph block with the specified rich text content.
+
 ### EXAMPLE 3
 ```
 New-NotionParagraphBlock -RichText "This is a paragraph." -Color "yellow"
 ```
+
+Creates a new Notion paragraph block with the specified rich text content and color.
 
 ## PARAMETERS
 
@@ -49,11 +44,11 @@ The color for the paragraph block.
 
 ```yaml
 Type: Object
-Parameter Sets: WithTextAndColor
+Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 2
 Default value: Default
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -64,11 +59,11 @@ The rich text content for the paragraph block.
 
 ```yaml
 Type: Object[]
-Parameter Sets: WithTextAndColor, WithText
-Aliases:
+Parameter Sets: (All)
+Aliases: Text, Content
 
-Required: True
-Position: Named
+Required: False
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

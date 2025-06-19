@@ -99,6 +99,9 @@
 ### [New-NotionEquationBlock](New-NotionEquationBlock.md)
 {{ Fill in the Description }}
 
+### [New-NotionFile](New-NotionFile.md)
+{{ Fill in the Description }}
+
 ### [New-NotionFileBlock](New-NotionFileBlock.md)
 {{ Fill in the Description }}
 
@@ -118,6 +121,9 @@
 {{ Fill in the Description }}
 
 ### [New-NotionParagraphBlock](New-NotionParagraphBlock.md)
+{{ Fill in the Description }}
+
+### [New-NotionParent](New-NotionParent.md)
 {{ Fill in the Description }}
 
 ### [New-NotionPdfBlock](New-NotionPdfBlock.md)

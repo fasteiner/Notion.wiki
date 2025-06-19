@@ -90,6 +90,8 @@
     - [Add-NotionDatabaseProperty](Add-NotionDatabaseProperty)
     - [New-NotionDatabaseProperty](New-NotionDatabaseProperty)
     - [Remove-NotionDatabaseProperty](Remove-NotionDatabaseProperty)
+- File
+  - [New-NotionFile](New-NotionFile)
 - Page
   - [Get-NotionPage](Get-NotionPage)
   - [Get-NotionPageChildren](Get-NotionPageChildren)
@@ -100,6 +102,8 @@
   - PageProperties
     - [Get-NotionPageProperty](Get-NotionPageProperty)
     - [Update-NotionPageProperty](Update-NotionPageProperty)
+- Parent
+  - [New-NotionParent](New-NotionParent)
 - User
   - [Get-NotionUser](Get-NotionUser)</details>
 
@@ -182,7 +186,7 @@
   - [custom_emoji](02_custom_emoji)
 - File
   - [file](01_file)
-  - [notion_hosted_file](02_notion_hosted_file)
+  - [hosted_file](02_hosted_file)
   - [external_file](03_external_file)
 - General
   - [icon](00_icon)

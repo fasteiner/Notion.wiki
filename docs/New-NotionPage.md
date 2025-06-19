@@ -6,8 +6,8 @@ Creates a new Notion page.
 ## SYNTAX
 
 ```
-New-NotionPage [[-parent_obj] <Object>] [[-properties] <Hashtable>] [[-children] <Object>] [[-icon] <Object>]
- [[-cover] <Object>] [[-title] <Object>] [<CommonParameters>]
+New-NotionPage [-parent_obj] <Object> [[-properties] <Hashtable>] [[-children] <Object>] [[-Icon] <Object>]
+ [[-Cover] <Object>] [[-Title] <Object>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -20,6 +20,16 @@ If no parent object is provided, the page will be created at the root (workspace
 ```
 New-NotionPage -parent_obj $parent -properties @{Property1="Value1"} -title "New Page Title"
 ```
+
+Creates a new Notion page with the specified parent object, properties, and title "New Page Title".
+
+### EXAMPLE 2
+```
+$parent = New-NotionParent -Type "workspace"
+New-NotionPage -parent_obj $parent -properties @{Title="My New Page"; Status="Draft"} -children @([notion_paragraph_block]::new("This is a new page.")) -Icon (New-NotionEmoji -Emoji "📄") -Cover (New-NotionFile -Type "external" -Url "https://example.com/cover.jpg")
+```
+
+Creates a new Notion page under the specified workspace parent with properties, children blocks, an icon, and a cover image.
 
 ## PARAMETERS
 
@@ -38,7 +48,7 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -cover
+### -Cover
 The cover image of the page (see notion_file).
 
 ```yaml
@@ -53,7 +63,7 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -icon
+### -Icon
 The icon of the page.
 
 ```yaml
@@ -77,7 +87,7 @@ Type: Object
 Parameter Sets: (All)
 Aliases:
 
-Required: False
+Required: True
 Position: 1
 Default value: None
 Accept pipeline input: False
@@ -100,7 +110,7 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -title
+### -Title
 The title of the page.
 This will overwrite the title property if it exists.
 

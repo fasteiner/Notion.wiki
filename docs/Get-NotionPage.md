@@ -6,7 +6,7 @@ Retrieves properties of a Notion page using the Notion API.
 ## SYNTAX
 
 ```
-Get-NotionPage -PageId <String> [-maxDepth <Int32>] [<CommonParameters>]
+Get-NotionPage [-PageId] <String> [-Raw] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -25,22 +25,6 @@ This example retrieves the page with the specified ID.
 
 ## PARAMETERS
 
-### -maxDepth
-The maximum depth of subblocks objects.
-The default is 5.
-
-```yaml
-Type: Int32
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: 5
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -PageId
 The unique identifier of the Notion page.
 This is a required parameter.
@@ -51,8 +35,23 @@ Parameter Sets: (All)
 Aliases: Id
 
 Required: True
-Position: Named
+Position: 1
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Raw
+If this switch is enabled, the raw response from the API call will be returned.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

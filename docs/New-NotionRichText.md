@@ -5,26 +5,9 @@ Creates a new Notion rich text block object.
 
 ## SYNTAX
 
-### None (Default)
 ```
-New-NotionRichText [<CommonParameters>]
-```
-
-### WithTextAnnotationsAndLink
-```
-New-NotionRichText -Text <String> [-Annotations] <Object> [-Link] <Object> 
+New-NotionRichText [[-Type] <String>] [[-Annotations] <Object>] [[-Text] <String>] [[-Link] <Object>]
  [<CommonParameters>]
-```
-
-### WithTextAnnotations
-```
-New-NotionRichText -Text <String> [-Annotations] <Object> 
- [<CommonParameters>]
-```
-
-### WithText
-```
-New-NotionRichText -Text <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -62,10 +45,10 @@ The annotations (bold, italic, etc.) for the rich text block.
 
 ```yaml
 Type: Object
-Parameter Sets: WithTextAnnotationsAndLink, WithTextAnnotations
+Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: 2
 Default value: None
 Accept pipeline input: False
@@ -77,11 +60,11 @@ The link object or URL for the rich text block.
 
 ```yaml
 Type: Object
-Parameter Sets: WithTextAnnotationsAndLink
+Parameter Sets: (All)
 Aliases:
 
-Required: True
-Position: 3
+Required: False
+Position: 4
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -92,12 +75,27 @@ The text content for the rich text block.
 
 ```yaml
 Type: String
-Parameter Sets: WithTextAnnotationsAndLink, WithTextAnnotations, WithText
+Parameter Sets: (All)
 Aliases:
 
-Required: True
-Position: Named
+Required: False
+Position: 3
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Type
+{{ Fill Type Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 1
+Default value: Text
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
