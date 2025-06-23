@@ -6,7 +6,7 @@ Creates a new Notion callout block object.
 ## SYNTAX
 
 ```
-New-NotionCalloutBlock [-RichText <Object>] [-Icon <Object>] [-Color <notion_color>]
+New-NotionCalloutBlock [-RichText <Object[]>] [-Icon <Object>] [-Color <notion_color>]
  [<CommonParameters>]
 ```
 
@@ -65,7 +65,7 @@ Accept wildcard characters: False
 The rich text content for the callout block.
 
 ```yaml
-Type: Object
+Type: Object[]
 Parameter Sets: (All)
 Aliases:
 

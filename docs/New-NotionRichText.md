@@ -5,8 +5,15 @@ Creates a new Notion rich text block object.
 
 ## SYNTAX
 
+### Text
 ```
 New-NotionRichText [[-Type] <String>] [[-Annotations] <Object>] [[-Text] <String>] [[-Link] <Object>]
+ [<CommonParameters>]
+```
+
+### ConvertFromMarkdown
+```
+New-NotionRichText [[-Type] <String>] [[-Annotations] <Object>] [[-MarkdownText] <String>] [[-Link] <Object>]
  [<CommonParameters>]
 ```
 
@@ -70,12 +77,27 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -MarkdownText
+{{ Fill MarkdownText Description }}
+
+```yaml
+Type: String
+Parameter Sets: ConvertFromMarkdown
+Aliases:
+
+Required: False
+Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -Text
 The text content for the rich text block.
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Text
 Aliases:
 
 Required: False

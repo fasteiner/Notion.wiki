@@ -75,7 +75,7 @@ The code text to be included in the code block.
 ```yaml
 Type: Object
 Parameter Sets: (All)
-Aliases:
+Aliases: Code, Content
 
 Required: False
 Position: Named

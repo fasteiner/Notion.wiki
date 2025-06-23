@@ -96,6 +96,9 @@
 ### [New-NotionEmbedBlock](New-NotionEmbedBlock.md)
 {{ Fill in the Description }}
 
+### [New-NotionEmoji](New-NotionEmoji.md)
+{{ Fill in the Description }}
+
 ### [New-NotionEquationBlock](New-NotionEquationBlock.md)
 {{ Fill in the Description }}
 

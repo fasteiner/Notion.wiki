@@ -90,6 +90,8 @@
     - [Add-NotionDatabaseProperty](Add-NotionDatabaseProperty)
     - [New-NotionDatabaseProperty](New-NotionDatabaseProperty)
     - [Remove-NotionDatabaseProperty](Remove-NotionDatabaseProperty)
+- Emoji
+  - [New-NotionEmoji](New-NotionEmoji)
 - File
   - [New-NotionFile](New-NotionFile)
 - Page
