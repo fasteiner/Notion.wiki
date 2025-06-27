@@ -35,8 +35,6 @@
     - ChildPage
       - [New-NotionChildPageBlock](New-NotionChildPageBlock)
   - Cmds
-    - Image
-      - [New-NotionImageBlock](New-NotionImageBlock)
     - Pdf
       - [New-NotionPdfBlock](New-NotionPdfBlock)
     - Video
@@ -58,6 +56,8 @@
   - Heading
     - [Add-NotionHeaderToBlock](Add-NotionHeaderToBlock)
     - [New-NotionHeadingBlock](New-NotionHeadingBlock)
+  - Image
+    - [New-NotionImageBlock](New-NotionImageBlock)
   - LinkPreview
     - [New-NotionLinkPreviewBlock](New-NotionLinkPreviewBlock)
   - NumberedListItem

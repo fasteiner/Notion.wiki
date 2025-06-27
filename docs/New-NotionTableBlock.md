@@ -1,38 +1,111 @@
 # New-NotionTableBlock
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Creates a new Notion table.
 
 ## SYNTAX
 
+### ParamSetTableData (Default)
 ```
-New-NotionTableBlock [-parameter1] <Object> [<CommonParameters>]
+New-NotionTableBlock [-TableData] <Object> [-has_column_header] [-has_row_header] [-NoPivot]
+ [<CommonParameters>]
+```
+
+### ParamSetEmptyTable
+```
+New-NotionTableBlock [-empty_table] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+The New-NotionTableBlock function creates a new Notion table with specified table data, column headers, and row headers.
+By default, the function may automatically pivot (transpose) the data for row headers.
+Use the -NoPivot switch to prevent this automatic pivoting.
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:> {{ Add example code here }}
+### EXAMPLE 1
+```
+$table = New-NotionTableBlock -TableData @( @("Cell1", "Cell2"), @("Cell3", "Cell4") ) -has_column_header
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+$table = New-NotionTableBlock -TableData @( @("Header1", "Cell1"), @("Header2", "Cell2") ) -has_row_header -NoPivot
+```
 
 ## PARAMETERS
 
-### -parameter1
-{{ Fill parameter1 Description }}
+### -empty_table
+Can be specified to create an empty table with no data.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: ParamSetEmptyTable
+Aliases: empty
+
+Required: False
+Position: 2
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -has_column_header
+Indicates whether the table has a column header.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: ParamSetTableData
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -has_row_header
+Indicates whether the table has a row header.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: ParamSetTableData
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NoPivot
+Prevents automatic pivoting (transposing) of the table data when row headers are used.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: ParamSetTableData
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -TableData
+The data for the table.
+This should be a two-dimensional array of objects, OrderedDictionaries or hashtables.
 
 ```yaml
 Type: Object
-Parameter Sets: (All)
-Aliases:
+Parameter Sets: ParamSetTableData
+Aliases: data
 
 Required: True
-Position: 0
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -43,11 +116,11 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
 ## OUTPUTS
 
-### System.Void
+### [notion_table_block] object
 ## NOTES
+This function requires the New-NotionTableBlockRow function and the [notion_table_block] class to be defined.
 
 ## RELATED LINKS
 

@@ -1,38 +1,37 @@
 # New-NotionTableRowBlock
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Creates a new Notion table row.
 
 ## SYNTAX
 
 ```
-New-NotionTableRowBlock [-parameter1] <Object> [<CommonParameters>]
+New-NotionTableRowBlock [[-CellData] <Object[]>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+The New-NotionTableRowBlock function creates a new Notion table row with specified cell data.
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:> {{ Add example code here }}
+### EXAMPLE 1
 ```
-
-{{ Add example description here }}
+$row = New-NotionTableRowBlock -CellData @("Cell1", "Cell2", "Cell3")
+```
 
 ## PARAMETERS
 
-### -parameter1
-{{ Fill parameter1 Description }}
+### -CellData
+The cell data for the table row.
+This should be an array of objects.
 
 ```yaml
-Type: Object
+Type: Object[]
 Parameter Sets: (All)
-Aliases:
+Aliases: data
 
-Required: True
-Position: 0
+Required: False
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -43,11 +42,11 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
 ## OUTPUTS
 
-### System.Void
+### [notion_table_row_block] object
 ## NOTES
+This function requires the [notion_table_row_block] class to be defined.
 
 ## RELATED LINKS
 

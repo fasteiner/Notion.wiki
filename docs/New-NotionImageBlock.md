@@ -6,7 +6,7 @@
 ## SYNTAX
 
 ```
-New-NotionImageBlock [-parameter1] <Object> [<CommonParameters>]
+New-NotionImageBlock [-File] <Object> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -23,8 +23,8 @@ PS C:> {{ Add example code here }}
 
 ## PARAMETERS
 
-### -parameter1
-{{ Fill parameter1 Description }}
+### -File
+{{ Fill File Description }}
 
 ```yaml
 Type: Object
@@ -46,7 +46,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ### None
 ## OUTPUTS
 
-### System.Void
+### notion_image_block
 ## NOTES
 
 ## RELATED LINKS

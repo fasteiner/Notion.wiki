@@ -49,6 +49,7 @@ Creates a rich text object with the specified text, annotations, and link.
 
 ### -Annotations
 The annotations (bold, italic, etc.) for the rich text block.
+If not specified, the properties of the parent object are used.
 
 ```yaml
 Type: Object
