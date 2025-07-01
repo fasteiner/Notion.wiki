@@ -34,11 +34,6 @@
     - [New-NotionChildDatabaseBlock](New-NotionChildDatabaseBlock)
     - ChildPage
       - [New-NotionChildPageBlock](New-NotionChildPageBlock)
-  - Cmds
-    - Pdf
-      - [New-NotionPdfBlock](New-NotionPdfBlock)
-    - Video
-      - [New-NotionVideoBlock](New-NotionVideoBlock)
   - Code
     - [New-NotionCodeBlock](New-NotionCodeBlock)
   - Column
@@ -64,6 +59,8 @@
     - [New-NotionNumberedListItemBlock](New-NotionNumberedListItemBlock)
   - Paragraph
     - [New-NotionParagraphBlock](New-NotionParagraphBlock)
+  - Pdf
+    - [New-NotionPdfBlock](New-NotionPdfBlock)
   - Quote
     - [New-NotionQuoteBlock](New-NotionQuoteBlock)
   - Synced
@@ -78,6 +75,8 @@
     - [New-NotionToDoBlock](New-NotionToDoBlock)
   - Toggle
     - [New-NotionToggleBlock](New-NotionToggleBlock)
+  - Video
+    - [New-NotionVideoBlock](New-NotionVideoBlock)
 - Database
   - [Add-NotionPageToDatabase](Add-NotionPageToDatabase)
   - [Edit-NotionDatabase](Edit-NotionDatabase)
