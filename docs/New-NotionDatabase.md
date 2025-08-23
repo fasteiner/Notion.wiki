@@ -32,7 +32,7 @@ $properties = @{
 New-NotionDatabase -parent_obj $parent -title $title -properties $properties
 ```
 
-This command creates a new Notion database within the specified parent page, title, and properties.
+This command adds a Notion database within the specified parent, title, and properties.
 
 ## PARAMETERS
 

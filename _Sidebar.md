@@ -78,6 +78,7 @@
   - Video
     - [New-NotionVideoBlock](New-NotionVideoBlock)
 - Database
+  - [Add-NotionDatabaseToParent](Add-NotionDatabaseToParent)
   - [Add-NotionPageToDatabase](Add-NotionPageToDatabase)
   - [Edit-NotionDatabase](Edit-NotionDatabase)
   - [Get-NotionDatabase](Get-NotionDatabase)

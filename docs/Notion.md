@@ -9,6 +9,9 @@
 ### [Add-NotionDatabaseProperty](Add-NotionDatabaseProperty.md)
 {{ Fill in the Description }}
 
+### [Add-NotionDatabaseToParent](Add-NotionDatabaseToParent.md)
+{{ Fill in the Description }}
+
 ### [Add-NotionHeaderToBlock](Add-NotionHeaderToBlock.md)
 {{ Fill in the Description }}
 
