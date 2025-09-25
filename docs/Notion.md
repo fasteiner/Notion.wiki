@@ -144,6 +144,12 @@
 ### [New-NotionRichTextAnnotation](New-NotionRichTextAnnotation.md)
 {{ Fill in the Description }}
 
+### [New-NotionRichTextEquation](New-NotionRichTextEquation.md)
+{{ Fill in the Description }}
+
+### [New-NotionRichTextText](New-NotionRichTextText.md)
+{{ Fill in the Description }}
+
 ### [New-NotionSyncedBlock](New-NotionSyncedBlock.md)
 {{ Fill in the Description }}
 

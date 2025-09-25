@@ -22,6 +22,8 @@
   - _RichText
     - [New-NotionRichText](New-NotionRichText)
     - [New-NotionRichTextAnnotation](New-NotionRichTextAnnotation)
+    - [New-NotionRichTextEquation](New-NotionRichTextEquation)
+    - [New-NotionRichTextText](New-NotionRichTextText)
   - Bookmark
     - [New-NotionBookmarkBlock](New-NotionBookmarkBlock)
   - Breadcrumb

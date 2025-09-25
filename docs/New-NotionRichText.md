@@ -5,15 +5,21 @@ Creates a new Notion rich text block object.
 
 ## SYNTAX
 
+### Equation
+```
+New-NotionRichText [[-Annotations] <Object>] [-Expression <String>] 
+ [<CommonParameters>]
+```
+
 ### Text
 ```
-New-NotionRichText [[-Type] <String>] [[-Annotations] <Object>] [[-Text] <String>] [[-Link] <Object>]
+New-NotionRichText [[-Annotations] <Object>] [[-Text] <String>] [-Link <Object>]
  [<CommonParameters>]
 ```
 
 ### ConvertFromMarkdown
 ```
-New-NotionRichText [[-Type] <String>] [[-Annotations] <Object>] [[-MarkdownText] <String>] [[-Link] <Object>]
+New-NotionRichText [[-Annotations] <Object>] [[-MarkdownText] <String>] 
  [<CommonParameters>]
 ```
 
@@ -63,16 +69,31 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -Expression
+{{ Fill Expression Description }}
+
+```yaml
+Type: String
+Parameter Sets: Equation
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -Link
 The link object or URL for the rich text block.
 
 ```yaml
 Type: Object
-Parameter Sets: (All)
+Parameter Sets: Text
 Aliases:
 
 Required: False
-Position: 4
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -104,21 +125,6 @@ Aliases:
 Required: False
 Position: 3
 Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Type
-{{ Fill Type Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: 1
-Default value: Text
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

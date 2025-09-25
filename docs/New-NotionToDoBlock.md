@@ -5,20 +5,9 @@ Creates a new Notion to-do block object.
 
 ## SYNTAX
 
-### None (Default)
 ```
-New-NotionToDoBlock [<CommonParameters>]
-```
-
-### WithTextAndChecked
-```
-New-NotionToDoBlock -RichText <Object> -Checked <Boolean> 
+New-NotionToDoBlock [-rich_text] <Object> [-Checked] [[-Color] <notion_color>]
  [<CommonParameters>]
-```
-
-### WithText
-```
-New-NotionToDoBlock -RichText <Object> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -48,27 +37,43 @@ New-NotionToDoBlock -RichText "Buy milk" -Checked $true
 Indicates whether the to-do item is checked.
 
 ```yaml
-Type: Boolean
-Parameter Sets: WithTextAndChecked
+Type: SwitchParameter
+Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: Named
 Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -RichText
-The rich text content for the to-do item.
+### -Color
+{{ Fill Color Description }}
+
+```yaml
+Type: notion_color
+Parameter Sets: (All)
+Aliases:
+Accepted values: blue, blue_background, brown, brown_background, default, default_background, gray, gray_background, green, green_background, orange, orange_background, pink, pink_background, purple, purple_background, red, red_background, yellow, yellow_background
+
+Required: False
+Position: 2
+Default value: Default
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -rich_text
+{{ Fill rich_text Description }}
 
 ```yaml
 Type: Object
-Parameter Sets: WithTextAndChecked, WithText
-Aliases:
+Parameter Sets: (All)
+Aliases: Text, RichText, Content
 
 Required: True
-Position: Named
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

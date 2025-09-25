@@ -18,7 +18,7 @@ New-NotionFileBlock -Name <String> -Caption <Object> -Url <String>
 
 ### Hosted
 ```
-New-NotionFileBlock -Name <String> -Caption <Object> -Url <String> [-ExpiryTime <Object>]
+New-NotionFileBlock -Name <String> -Caption <Object> -Url <String> -ExpiryTime <Object>
  [<CommonParameters>]
 ```
 
@@ -79,7 +79,7 @@ Type: Object
 Parameter Sets: Hosted
 Aliases:
 
-Required: False
+Required: True
 Position: Named
 Default value: None
 Accept pipeline input: False

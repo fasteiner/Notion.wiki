@@ -12,7 +12,8 @@ New-NotionEmbedBlock [<CommonParameters>]
 
 ### BothParams
 ```
-New-NotionEmbedBlock -Url <String> -Caption <Object> [<CommonParameters>]
+New-NotionEmbedBlock -Url <String> [-Caption <Object>] 
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -46,7 +47,7 @@ Type: Object
 Parameter Sets: BothParams
 Aliases:
 
-Required: True
+Required: False
 Position: Named
 Default value: None
 Accept pipeline input: False
